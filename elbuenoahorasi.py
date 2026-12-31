@@ -1,4 +1,4 @@
-import random
+import random 
 import time
 print ( )
 print ("¡Hola, mundo! Hello, world! 🍄")
